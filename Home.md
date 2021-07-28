@@ -8,6 +8,8 @@ Simply [use the repo as a project template](https://github.com/UCF/CM-Custom-Ema
 
 Alternatively, if you don't want to create a new project in Github, you can create a new folder in your local development environment, `cd` to it, and run `git clone --depth=1 git@github.com:UCF/CM-Custom-Email-Template.git .; rm -rf .git`, then proceed with the rest of the setup steps in the README.
 
+Once you've finished all setup steps, you can rename `template.html` to something more specific to your campaign, and/or add additional HTML files as needed.
+
 ## Things to know / project assumptions
 
 - **Testing:** The developer is responsible for testing generated email HTML in all supported email clients and ensuring the email loads as intended.  The styles provided in this boilerplate should generally work out-of-the-box, but, email clients are notoriously finicky and inconsistent, and rendering behavior can change over time.
