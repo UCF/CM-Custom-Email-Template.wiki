@@ -6,12 +6,13 @@ This template repo is a boilerplate set of files for custom HTML email developme
 
 1. **Create a new repo with the project template:**
 
-    Simply [use the repo as a project template](https://github.com/UCF/CM-Custom-Email-Template/generate) in Github to create a new project with, then pull the repo down to your local development environment and follow the setup steps in the README to configure settings and install packages.
+    Simply [use the repo as a project template](https://github.com/UCF/CM-Custom-Email-Template/generate) in Github to create a new project with, then pull the repo down to your local development environment.
 
-    Alternatively, if you don't want to create a new project in Github, you can create a new folder in your local development environment, `cd` to it, and run `git clone --depth=1 git@github.com:UCF/CM-Custom-Email-Template.git .; rm -rf .git`, then proceed with the rest of the setup steps in the README.
+    Alternatively, if you don't want to create a new project in Github, you can create a new folder in your local development environment, `cd` to it, and run `git clone --depth=1 git@github.com:UCF/CM-Custom-Email-Template.git .; rm -rf .git`.
 
-2. **Rename** `src/template.html` to something more specific to your campaign, and/or add additional HTML files as needed.
-3. **Update the README** to change the project name at the top of the file and add any other unique information relevant to your specific project.
+2. **Follow the setup steps** in the README to configure settings and install packages.
+3. **Rename** `src/template.html` to something more specific to your campaign, and/or add additional HTML files as needed.
+4. **Update the README** to change the project name at the top of the file and add/edit any other unique information relevant to your specific project.
 
 ## Things to know / project assumptions
 
