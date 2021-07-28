@@ -2,11 +2,11 @@
 
 This template repo is a boilerplate set of files for custom HTML email development, for use by UCF Communications and Marketing (specifically, UCF Web Communications/Webcom).  It includes opinionated build steps and a baseline set of styles for rapid development of emails that can't be built using existing WYSIWYG tools.
 
-## Getting started
+## Setup
 
-Simply [use the repo as a project template](https://github.com/UCF/CM-Custom-Email-Template/generate) in Github to create a new project with, then pull the repo down to your local development environment and follow the steps in the README to configure settings and install packages.
+Simply [use the repo as a project template](https://github.com/UCF/CM-Custom-Email-Template/generate) in Github to create a new project with, then pull the repo down to your local development environment and follow the setup steps in the README to configure settings and install packages.
 
-Each HTML file in the `src/` directory will be processed and saved out to `dist/` whenever `gulp default` and `gulp watch` are run.  HTML files in `dist/` are ready for testing.
+Alternatively, if you don't want to create a new project in Github, you can create a new folder in your local development environment, `cd` to it, and run `git clone --depth=1 git@github.com:UCF/CM-Custom-Email-Template.git .; rm -rf .git`, then proceed with the rest of the setup steps in the README.
 
 ## Things to know / project assumptions
 
