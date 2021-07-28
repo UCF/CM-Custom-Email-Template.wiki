@@ -2,7 +2,7 @@
 
 This template repo is a boilerplate set of files for custom HTML email development, for use by UCF Communications and Marketing (specifically, UCF Web Communications/Webcom).  It includes opinionated build steps and a baseline set of styles for rapid development of emails that can't be built using existing WYSIWYG tools.
 
-## Setup
+## Getting started
 
 1. **Create a new repo with the project template:**
 
